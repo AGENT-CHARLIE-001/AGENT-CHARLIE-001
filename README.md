@@ -11,6 +11,9 @@
 </p>
 
 <!-- projects:start -->
+<p align="center">
+  <img src="./assets/projects/mission-01.svg" alt="Mission 01: next-mission" width="49%" />
+</p>
 <!-- projects:end -->
 
 <p align="center">
