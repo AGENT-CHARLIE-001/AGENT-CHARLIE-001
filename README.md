@@ -12,12 +12,12 @@
 
 <!-- projects:start -->
 <p align="center">
-  <a href="https://github.com/AGENT-CHARLIE-001/agent-charlie-learn"><img src="./assets/projects/mission-01.svg" alt="Mission 01: agent-charlie-learn" width="49%" /></a>
-  <a href="https://github.com/AGENT-CHARLIE-001/CHARLIE"><img src="./assets/projects/mission-02.svg" alt="Mission 02: CHARLIE" width="49%" /></a>
+  <a href="https://github.com/AGENT-CHARLIE-001/QUANTORA-"><img src="./assets/projects/mission-01.svg" alt="Mission 01: QUANTORA-" width="49%" /></a>
+  <a href="https://github.com/AGENT-CHARLIE-001/agent-charlie-learn"><img src="./assets/projects/mission-02.svg" alt="Mission 02: agent-charlie-learn" width="49%" /></a>
 </p>
 <p align="center">
-  <a href="https://github.com/AGENT-CHARLIE-001/QUANT-FINANCE"><img src="./assets/projects/mission-03.svg" alt="Mission 03: QUANT-FINANCE" width="49%" /></a>
-  <a href="https://github.com/AGENT-CHARLIE-001/AEGIS"><img src="./assets/projects/mission-04.svg" alt="Mission 04: AEGIS" width="49%" /></a>
+  <a href="https://github.com/AGENT-CHARLIE-001/CHARLIE"><img src="./assets/projects/mission-03.svg" alt="Mission 03: CHARLIE" width="49%" /></a>
+  <a href="https://github.com/AGENT-CHARLIE-001/QUANT-FINANCE"><img src="./assets/projects/mission-04.svg" alt="Mission 04: QUANT-FINANCE" width="49%" /></a>
 </p>
 <!-- projects:end -->
 
